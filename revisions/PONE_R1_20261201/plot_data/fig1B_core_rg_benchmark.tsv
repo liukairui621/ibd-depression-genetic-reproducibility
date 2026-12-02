@@ -1,4 +1,7 @@
 pair_lbl	spec	rg	se	p	ci_low	ci_high
 Primary Pair 1: Howard MDD × FinnGen IBD	Unconstrained LDSC (primary)	0.1205	0.0336	0.00032844	0.054644	0.186356
-External NFE: Howard MDD × de Lange IBD	Unconstrained LDSC (primary)	0.1242	0.0291	1.9345e-05	0.067164	0.181236
 Primary Pair 1: Howard MDD × FinnGen IBD	Zero-overlap constrained (int = 0)	0.075	0.0239	0.0017	0.028156	0.121844
+Primary Pair 2: FinnGen DEP × de Lange IBD	Unconstrained LDSC (primary)	0.0829	0.0351	0.0181853046627452	0.014104	0.151696
+Primary Pair 2: FinnGen DEP × de Lange IBD	Zero-overlap constrained (int = 0)	0.0933	0.0266	5e-04	0.041164	0.145436
+External NFE: Howard MDD × de Lange IBD	Unconstrained LDSC (primary)	0.1242	0.0291	1.97196879835707e-05	0.067164	0.181236
+Within-FinnGen: FinnGen DEP × FinnGen IBD	Unconstrained LDSC (primary)	0.0807	0.0508	0.112154641670493	-0.018868	0.180268
