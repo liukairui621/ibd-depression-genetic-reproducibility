@@ -1,8 +1,8 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this code or its derived results, please cite the associated article."
 title: "IBD-depression genetic reproducibility"
 type: dataset
-version: 2.3.1-plos-one-r1
+version: 2.3.2-plos-one-r1
 date-released: 2026-12-02
 authors:
   - family-names: Chen
