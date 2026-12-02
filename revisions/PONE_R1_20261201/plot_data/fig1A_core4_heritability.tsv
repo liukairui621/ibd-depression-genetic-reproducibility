@@ -1,0 +1,9 @@
+trait	role	cases	controls	total_N	sample_prev	pop_prev_primary	h2_obs	h2_obs_se	h2_z	h2_liab_primary	h2_liab_se	h2_liab_K_low	K_low	h2_liab_K_high	K_high	N_eff	h2_liab_Neff	h2_liab_Neff_se	intercept	intercept_se	mean_chisq	n_valid_snps	clean_trait
+MDD_Howard2019	Core_Primary	170756	329443	500199	0.34138	0.15	0.048	0.0021	22.8571	0.0639	0.0028	0.0561	0.1	0.0697	0.2	449855.9	0.0638	0.0028	1.0594	0.0101	1.5885	1148943	"Howard 2019 MDD
+(N = 500,199; 34.1% cases)"
+DEP_FinnGen_R12	Core_Primary	59333	434831	494164	0.12007	0.15	0.0308	0.0019	16.2105	0.0871	0.0054	0.0767	0.1	0.0952	0.2	208836.2	0.0872	0.0054	1.1737	0.0111	1.5184	1154104	"FinnGen R12 Depression
+(N = 494,164; 12.0% cases)"
+IBD_FinnGen_R12	Core_Primary_and_Ext	10960	489388	500348	0.0219	0.005	0.0177	0.0022	8.0455	0.0976	0.012	0.0883	0.003	0.114	0.01	42879.7	0.0978	0.0122	1.151	0.0146	1.365	1154085	"FinnGen R12 IBD
+(N = 500,348; 2.2% cases)"
+IBD_deLange2017	Core_Primary_and_Ext	25042	34915	59957	0.41767	0.005	0.2174	0.0226	9.6195	0.1058	0.011	0.0955	0.003	0.1233	0.01	58331.2	0.1058	0.011	1.1794	0.01	1.4966	1145420	"de Lange 2017 IBD
+(N = 59,957; 41.7% cases)"

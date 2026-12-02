@@ -1,0 +1,15 @@
+axis	level	spec	estimate	se	ci_low	ci_high	clean_level	axis_label
+depression_definition	UKB_LifetimeMDD	Joint GenomicSEM (free intercept)	0.157675489637226	0.0376800871717043	0.0838225187806857	0.231528460493767	CIDI-SF Lifetime MDD (clinical)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_MDDRecur	Joint GenomicSEM (free intercept)	0.162807560626654	0.0389462353687852	0.0864729393038352	0.239142181949473	CIDI-SF Recurrent MDD (clinical)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_GPpsy	Joint GenomicSEM (free intercept)	0.110555253553654	0.0244542831938445	0.0626248584937185	0.158485648613589	Broad GP help-seeking (minimal)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_ICD10Dep	Joint GenomicSEM (free intercept)	0.126608510971811	0.0436686046740117	0.041018045810748	0.212198976132874	Hospital ICD-10 Depression	Depression phenotype definition (clinical vs minimal)
+ibd_subtype	IBD	Joint GenomicSEM (free intercept)	0.148941030294639	0.0288027451814092	0.092487649739077	0.205394410850201	Combined IBD	IBD diagnostic subtype
+ibd_subtype	CD	Joint GenomicSEM (free intercept)	0.152736986885903	0.0284614955843085	0.0969524555406589	0.208521518231148	Crohn's disease (CD)	IBD diagnostic subtype
+ibd_subtype	UC	Joint GenomicSEM (free intercept)	0.116557093911466	0.0304906512678422	0.0567954174264955	0.176318770396437	Ulcerative colitis (UC)	IBD diagnostic subtype
+depression_definition	UKB_LifetimeMDD	Zero-overlap LDSC marginal (IVW)	0.113930869139854	0.0198919395761412	0.0749426675706168	0.15291907070909	CIDI-SF Lifetime MDD (clinical)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_MDDRecur	Zero-overlap LDSC marginal (IVW)	0.114732940247019	0.0208020762608309	0.073960870775791	0.155505009718248	CIDI-SF Recurrent MDD (clinical)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_GPpsy	Zero-overlap LDSC marginal (IVW)	0.0849569681049545	0.0127861839643602	0.0598960475348085	0.110017888675101	Broad GP help-seeking (minimal)	Depression phenotype definition (clinical vs minimal)
+depression_definition	UKB_ICD10Dep	Zero-overlap LDSC marginal (IVW)	0.123119241442438	0.0213062906149146	0.081358911837205	0.16487957104767	Hospital ICD-10 Depression	Depression phenotype definition (clinical vs minimal)
+ibd_subtype	IBD	Zero-overlap LDSC marginal (IVW)	0.103858325147952	0.0136224231273063	0.0771583758184315	0.130558274477472	Combined IBD	IBD diagnostic subtype
+ibd_subtype	CD	Zero-overlap LDSC marginal (IVW)	0.112767390908367	0.0159784432492878	0.0814496421397631	0.144085139676971	Crohn's disease (CD)	IBD diagnostic subtype
+ibd_subtype	UC	Zero-overlap LDSC marginal (IVW)	0.0889330601598039	0.0161119873243442	0.0573535650040893	0.120512555315519	Ulcerative colitis (UC)	IBD diagnostic subtype

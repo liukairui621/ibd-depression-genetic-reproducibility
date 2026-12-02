@@ -1,0 +1,64 @@
+{
+  "title": "Minimal underlying dataset and reproducibility archive for: Cross-cohort reproducibility of genetic overlap between inflammatory bowel disease and depression",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {
+      "name": "Chen, Weirun",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "Chen, Rong",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "Liu, Kairui",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "Huang, Yipei",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "He, Wei",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "Qian, Yan",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    },
+    {
+      "name": "Huang, Youxing",
+      "affiliation": "Department of Abdominal Surgery, The Second Affiliated Hospital of Guangzhou University of Chinese Medicine, Guangzhou, China"
+    }
+  ],
+  "description": "Minimal underlying dataset, figure plot-data tables, analysis scripts, frozen pre-analysis protocols, software environment manifests, and SHA256 provenance records replicating all main and supplementary findings in the PLOS ONE article 'Cross-cohort reproducibility of genetic overlap between inflammatory bowel disease and depression' (PONE-D-26-47072). Includes genome-wide LDSC (observed and liability-scale heritability, free and zero-overlap intercepts, sampling-dependent GenomicSEM contrasts), local LAVA and univariate-free SUPERGNOVA across 2,495 European LD blocks, 24-cell UK Biobank depression phenotype sensitivity matrices, reciprocal PLACO pleiotropy results, ancestry-matched FIN/NFE SuSiE-RSS fine-mapping diagnostics, multi-tissue and 18-region brain cortical/limbic eQTL/sQTL colocalisations, local UKB-PPP MST1 plasma pQTL colocalisation, and baseline-LD v2.2 annotation-stratified genetic covariance.",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "inflammatory bowel disease",
+    "Crohn's disease",
+    "ulcerative colitis",
+    "depression",
+    "major depressive disorder",
+    "genetic correlation",
+    "LDSC",
+    "LAVA",
+    "SUPERGNOVA",
+    "PLACO",
+    "SuSiE",
+    "colocalisation",
+    "MST1",
+    "GMPPB",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/liukairui621/ibd-depression-genetic-reproducibility",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "version": "2.3.0-plos-one-r1"
+}

@@ -1,0 +1,49 @@
+row_id	spec_id	n_cs
+1q32.1 (Block 154) | Howard MDD	Pooled_EUR	0
+1q32.1 (Block 154) | FinnGen DEP	Pooled_EUR	0
+1q32.1 (Block 154) | de Lange IBD	Pooled_EUR	1
+1q32.1 (Block 154) | FinnGen IBD	Pooled_EUR	2
+3p21.31 (Block 464) | Howard MDD	Pooled_EUR	0
+3p21.31 (Block 464) | FinnGen DEP	Pooled_EUR	1
+3p21.31 (Block 464) | de Lange IBD	Pooled_EUR	1
+3p21.31 (Block 464) | FinnGen IBD	Pooled_EUR	2
+11q12.2 (Block 1671) | Howard MDD	Pooled_EUR	1
+11q12.2 (Block 1671) | FinnGen DEP	Pooled_EUR	1
+11q12.2 (Block 1671) | de Lange IBD	Pooled_EUR	0
+11q12.2 (Block 1671) | FinnGen IBD	Pooled_EUR	0
+1q32.1 (Block 154) | Howard MDD	Matched_LD	0
+1q32.1 (Block 154) | FinnGen DEP	Matched_LD	0
+1q32.1 (Block 154) | de Lange IBD	Matched_LD	1
+1q32.1 (Block 154) | FinnGen IBD	Matched_LD	3
+3p21.31 (Block 464) | Howard MDD	Matched_LD	1
+3p21.31 (Block 464) | FinnGen DEP	Matched_LD	1
+3p21.31 (Block 464) | de Lange IBD	Matched_LD	1
+3p21.31 (Block 464) | FinnGen IBD	Matched_LD	1
+11q12.2 (Block 1671) | Howard MDD	Matched_LD	1
+11q12.2 (Block 1671) | FinnGen DEP	Matched_LD	1
+11q12.2 (Block 1671) | de Lange IBD	Matched_LD	0
+11q12.2 (Block 1671) | FinnGen IBD	Matched_LD	1
+1q32.1 (Block 154) | Howard MDD	s_Reg	0
+1q32.1 (Block 154) | FinnGen DEP	s_Reg	0
+1q32.1 (Block 154) | de Lange IBD	s_Reg	1
+1q32.1 (Block 154) | FinnGen IBD	s_Reg	2
+3p21.31 (Block 464) | Howard MDD	s_Reg	0
+3p21.31 (Block 464) | FinnGen DEP	s_Reg	1
+3p21.31 (Block 464) | de Lange IBD	s_Reg	1
+3p21.31 (Block 464) | FinnGen IBD	s_Reg	1
+11q12.2 (Block 1671) | Howard MDD	s_Reg	1
+11q12.2 (Block 1671) | FinnGen DEP	s_Reg	0
+11q12.2 (Block 1671) | de Lange IBD	s_Reg	0
+11q12.2 (Block 1671) | FinnGen IBD	s_Reg	0
+1q32.1 (Block 154) | Howard MDD	Outlier_QC	0
+1q32.1 (Block 154) | FinnGen DEP	Outlier_QC	0
+1q32.1 (Block 154) | de Lange IBD	Outlier_QC	1
+1q32.1 (Block 154) | FinnGen IBD	Outlier_QC	3
+3p21.31 (Block 464) | Howard MDD	Outlier_QC	1
+3p21.31 (Block 464) | FinnGen DEP	Outlier_QC	1
+3p21.31 (Block 464) | de Lange IBD	Outlier_QC	1
+3p21.31 (Block 464) | FinnGen IBD	Outlier_QC	1
+11q12.2 (Block 1671) | Howard MDD	Outlier_QC	1
+11q12.2 (Block 1671) | FinnGen DEP	Outlier_QC	1
+11q12.2 (Block 1671) | de Lange IBD	Outlier_QC	0
+11q12.2 (Block 1671) | FinnGen IBD	Outlier_QC	1

@@ -96,3 +96,7 @@ Target URL: https://github.com/liukairui621/ibd-depression-genetic-reproducibili
 
 Code: MIT license. Original data retain their providers' terms.
 Corresponding author: Youxing Huang (waiqike7@163.com).
+
+## PLOS ONE Major Revision Archive (`v2.3.0-plos-one-r1` / `revisions/PONE_R1_20261201/`)
+
+All supplementary statistical analyses, figure `plot_data/` tables, plotting scripts (`09`–`11`), reconciled 38-tab `S1_Table.xlsx`, `.zenodo.json` metadata, and SHA256 provenance records added during peer review (`PONE-D-26-47072`) are archived under `revisions/PONE_R1_20261201/`.

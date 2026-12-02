@@ -1,0 +1,15 @@
+locus	pair_type	trait1	trait2	cs1	cs2	top1	top2	r2_eur	r2_fin	n_exact_overlap	replicated
+block154	depression_cross_cohort	Howard_DEP	FinnGen_DEP							0	FALSE
+block154	ibd_cross_cohort	deLange_IBD	FinnGen_IBD	1	1	rs7554511	rs12132298	1	1	0	TRUE
+block154	ibd_cross_cohort	deLange_IBD	FinnGen_IBD	1	2	rs7554511	rs12566395	0.000602578258333794	0.0657918716967377	6	TRUE
+block154	ibd_cross_cohort	deLange_IBD	FinnGen_IBD	1	3	rs7554511	rs146236424	0.000663828119988697	0.077943041623429	0	FALSE
+block154	external_cross_disease	Howard_DEP	deLange_IBD							0	FALSE
+block154	finngen_cross_disease	FinnGen_DEP	FinnGen_IBD							0	FALSE
+block464	depression_cross_cohort	Howard_DEP	FinnGen_DEP	1	1	rs7617480	rs9862080	0.102778048026115	0.0648402800140413	0	FALSE
+block464	ibd_cross_cohort	deLange_IBD	FinnGen_IBD	1	1	rs1131095	rs34762726	1	1	12	TRUE
+block464	external_cross_disease	Howard_DEP	deLange_IBD	1	1	rs7617480	rs1131095	0.102910292709121	0.0648402800140413	0	FALSE
+block464	finngen_cross_disease	FinnGen_DEP	FinnGen_IBD	1	1	rs9862080	rs34762726	0.966367708343456	1	15	TRUE
+block1671	depression_cross_cohort	Howard_DEP	FinnGen_DEP	1	1	rs198457	rs4246215	0.108243840132378	0.0548842891683404	0	FALSE
+block1671	ibd_cross_cohort	deLange_IBD	FinnGen_IBD							0	FALSE
+block1671	external_cross_disease	Howard_DEP	deLange_IBD							0	FALSE
+block1671	finngen_cross_disease	FinnGen_DEP	FinnGen_IBD	1	1	rs4246215	rs174581	0.831526504863444	0.851409512038056	32	TRUE

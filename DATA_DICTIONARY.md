@@ -55,3 +55,16 @@ the archived scripts. They contain aggregate or summary-level results only.
 
 Column names are preserved from the analysis outputs. See the Methods and the
 two frozen protocols for estimands, thresholds, and interpretation rules.
+
+## Revision `PONE_R1_20261201` Minimal Underlying Dataset Directories
+
+- `revisions/PONE_R1_20261201/r3_1_rg_diff/`: Sampling-covariance-aware GenomicSEM genome-wide `r_g` difference tests (`primary_rg_difference_tests.tsv`, `core4_gsem_parameters.tsv`).
+- `revisions/PONE_R1_20261201/r3_2_intercept/`: Zero-overlap (`--intercept-gencov 0`), `--chisq-max 80`, GRCh38-to-GRCh37 build audit, and FIN-vs-EUR `|Delta AF| <= 0.10` LDSC sensitivity tables.
+- `revisions/PONE_R1_20261201/r3_3_heritability/`: Observed and liability-scale SNP heritability across all 12 European GWAS plus Howard `N=500,199` SHA256 downstream verification.
+- `revisions/PONE_R1_20261201/r3_4_lava/`: Empirical LDSC-intercept sample-overlap LAVA sensitivity (`47` blocks) and `Block 2449` (`21q22.11`) 6-pair dissection.
+- `revisions/PONE_R1_20261201/r3_4_supergnova/`: Univariate-free `SUPERGNOVA` local genetic covariance across all `2,495` autosomal LD blocks for both reciprocal primary pairs.
+- `revisions/PONE_R1_20261201/r3_5_susie_ld/`: Ancestry-matched `NFE` (`n=390`) and `FIN` (`n=99`) `SuSiE-RSS` LD mismatch diagnostics (`estimate_s_rss`, `kriging_rss`) across 4 specifications.
+- `revisions/PONE_R1_20261201/r3_5_mst1_local/`: Local recomputation of all 39 `UKB-PPP MST1` (`OID30713`, `n=33,473`) cis-pQTL credible sets against all 4 primary GWAS.
+- `revisions/PONE_R1_20261201/r3_5_qtl_expanded/`: 18 cortical/limbic brain `eQTL/sQTL` + `Sun2018` pQTL colocalisation tables, 37 ungated `coloc.susie` checks, 260-row decomposition, and `3p21.31` / `11q12.2` LD matrices.
+- `revisions/PONE_R1_20261201/plot_data/`: Exact underlying plot-data TSVs for `Fig 1`, `Fig 2`, `Fig 3`, `S1 Fig`, and `S2 Fig`.
+- `revisions/PONE_R1_20261201/minimal_dataset_tables/S1_Table.xlsx`: Complete 38-sheet supplementary workbook.

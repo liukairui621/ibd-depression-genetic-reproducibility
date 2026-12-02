@@ -1,0 +1,2 @@
+n_total_blocks	n_estimable_pair1	n_estimable_pair2	n_estimable_both_pairs	n_q05_within_pair1	n_q05_within_pair2	n_q05_pooled_pair1	n_q05_pooled_pair2	n_nom_p05_pair1	n_nom_p05_pair2	n_replicated_q05_within	n_replicated_q05_pooled	n_replicated_nom_p05	prop_same_sign_cov_all_both	pearson_r_local_gcov	pearson_p	spearman_r_local_gcov	spearman_p	sum_local_gcov_pair1	sum_local_gcov_pair2
+2495	2482	2486	2481	0	0	0	0	28	30	0	0	6	0.5086658605401048	0.09348520950785481	3.0961631816611052e-06	0.0320724546138917	0.11023826239707722	0.0028231912761671803	0.008469824509690856
